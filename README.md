@@ -64,10 +64,9 @@ python scripts/plot_sin.py
 python scripts/plot_hw.py
 python scripts/bernstein_study.py
 ```
-
 ## Status
 
-Verified in simulation. The board wrapper and constraints are written; the FPGA run on the Nexys A7 is next.
+Running on the Nexys A7-100T. With SW9 up (t = 0.5), the LEDs show 747, matching simulation bit for bit. Meets timing at 100 MHz (WNS 4.29 ns) using 52 LUTs and 82 flip-flops for sin(πt).
 
 ## Tools
 
